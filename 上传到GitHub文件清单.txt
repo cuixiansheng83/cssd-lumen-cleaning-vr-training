@@ -1,0 +1,25 @@
+CSSD管腔器械清洗VR训练系统 - GitHub上传清单
+
+项目所在文件夹：
+/Users/cuixiansheng/Documents/Codex/2026-04-24/vr-cssd-vr-vr-1-2
+
+请上传这些文件和文件夹：
+.github/workflows/deploy.yml
+.gitignore
+README.md
+index.html
+package.json
+tsconfig.json
+tsconfig.node.json
+vite.config.ts
+src/
+
+不要上传这些：
+node_modules/
+dist/
+.DS_Store
+
+说明：
+1. src/ 是整个文件夹，里面包含网页App源码。
+2. .github 是隐藏文件夹，Mac Finder 默认看不到。打开项目文件夹后按 Command + Shift + . 可以显示隐藏文件。
+3. GitHub Pages 自动部署依赖 .github/workflows/deploy.yml，所以这个文件必须上传。
